@@ -1,6 +1,7 @@
 ---
 title: ArtisanPack UI Analytics Documentation Home
 ---
+
 # ArtisanPack UI Analytics Documentation
 
 Welcome to the ArtisanPack UI Analytics documentation. This package provides comprehensive, privacy-first analytics tracking for Laravel applications with multi-provider support, real-time dashboards, and GDPR-compliant consent management.
