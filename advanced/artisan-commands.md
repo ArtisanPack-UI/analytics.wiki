@@ -67,7 +67,7 @@ php artisan analytics:list-sites
 ```
 
 Output:
-```
+```text
 +----+-------------+------------------+------------+---------+
 | ID | Name        | Domain           | API Key    | Active  |
 +----+-------------+------------------+------------+---------+
@@ -231,7 +231,7 @@ php artisan analytics:stats --site-id=1 --period=month
 ```
 
 Output:
-```
+```text
 Analytics Statistics (Last 30 Days)
 ===================================
 

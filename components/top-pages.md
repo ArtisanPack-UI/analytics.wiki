@@ -151,7 +151,10 @@ public function loadData(): void
 
 ### With Search Filter
 
+> **Note:** The TopPages component does not include a built-in search feature. To implement search functionality, you'll need to create a custom Livewire component that extends TopPages and adds a public `$search` property with filtering logic.
+
 ```blade
+{{-- This requires a custom component that extends TopPages --}}
 <div>
     <input
         type="text"
@@ -160,7 +163,7 @@ public function loadData(): void
         class="input input-bordered w-full mb-4"
     />
 
-    <livewire:artisanpack-analytics::top-pages />
+    <livewire:your-custom-top-pages />
 </div>
 ```
 
@@ -186,12 +189,14 @@ public function loadData(): void
 
 ### Clickable Rows
 
-Make rows link to the actual pages:
+Make rows link to the actual pages (using data attributes to prevent XSS):
 
 ```blade
 @foreach ($pages as $page)
     <tr class="hover:bg-base-200 cursor-pointer"
-        onclick="window.open('{{ $page['path'] }}', '_blank')">
+        x-data
+        data-path="{{ e($page['path']) }}"
+        @click="window.open($el.dataset.path, '_blank')">
         <td>{{ $page['title'] }}</td>
         <td>{{ $page['views'] }}</td>
     </tr>

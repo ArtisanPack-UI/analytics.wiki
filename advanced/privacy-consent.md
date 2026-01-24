@@ -43,8 +43,11 @@ The package is designed with privacy in mind:
 ```
 
 IP anonymization zeroes:
+
+```text
 - Last octet for IPv4 (192.168.1.100 → 192.168.1.0)
 - Last 80 bits for IPv6
+```
 
 ## Consent Management
 
@@ -323,7 +326,7 @@ Configure cookie names:
 
 Include in your privacy policy:
 
-```
+```text
 We use ArtisanPack UI Analytics to collect anonymized usage data.
 This includes:
 - Pages visited

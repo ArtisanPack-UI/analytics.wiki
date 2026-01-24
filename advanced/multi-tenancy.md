@@ -123,7 +123,6 @@ use ArtisanPackUI\Analytics\Models\Site;
 $site = Site::create([
     'name' => 'Client Website',
     'domain' => 'client.example.com',
-    'api_key' => Str::random(32),
     'is_active' => true,
     'tenant_id' => $tenant->id, // Optional
     'settings' => [
@@ -133,6 +132,10 @@ $site = Site::create([
         ],
     ],
 ]);
+
+// Generate and store the API key (creates a 64-character key and hashes it)
+$apiKey = $site->generateApiKey();
+// Save the plain-text API key securely - it won't be retrievable later
 ```
 
 ### Via Artisan

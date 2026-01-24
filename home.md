@@ -60,7 +60,7 @@ Welcome to the ArtisanPack UI Analytics documentation. This package provides com
 - **Livewire Components**: Pre-built dashboard widgets with Chart.js integration
 - **Goal Tracking**: Define and track conversions with URL, event, and engagement-based goals
 - **Session Management**: Automatic session tracking with engagement metrics
-- **Blade Directives**: Easy integration with `@analyticsScripts` and `@analyticsConsent`
+- **Blade Directives**: Easy integration with `@analyticsScripts` and `@analyticsConsentBanner`
 
 ## Quick Example
 
