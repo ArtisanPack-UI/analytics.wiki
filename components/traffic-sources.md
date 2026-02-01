@@ -239,7 +239,7 @@ Traffic sources automatically parse UTM parameters:
 - `utm_campaign` → Campaign (available in extended data)
 
 Example tracked URL:
-```
+```text
 https://yoursite.com/?utm_source=newsletter&utm_medium=email&utm_campaign=summer_sale
 ```
 

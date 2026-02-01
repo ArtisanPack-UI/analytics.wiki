@@ -214,9 +214,9 @@ class HandleConsentGranted
             // Enable marketing pixels
         }
 
-        // Log consent for compliance
+        // Log consent for compliance (use internal ID, not fingerprint)
         Log::info('Consent granted', [
-            'visitor' => $event->visitor->fingerprint,
+            'visitor_id' => $event->visitor->id,
             'categories' => $event->categories,
         ]);
     }
@@ -352,7 +352,7 @@ class AnalyticsEventSubscriber
         // ...
     }
 
-    public function subscribe(Dispatcher $events): array
+    public function subscribe(): array
     {
         return [
             PageViewRecorded::class => 'handlePageView',

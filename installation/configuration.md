@@ -257,6 +257,7 @@ Respect the browser's Do Not Track setting.
     'resolvers' => [
         ArtisanPackUI\Analytics\Resolvers\ApiKeyResolver::class,
         ArtisanPackUI\Analytics\Resolvers\HeaderResolver::class,
+        ArtisanPackUI\Analytics\Resolvers\SubdomainResolver::class,
         ArtisanPackUI\Analytics\Resolvers\DomainResolver::class,
     ],
     'base_domain' => env('ANALYTICS_BASE_DOMAIN'),
@@ -265,7 +266,7 @@ Respect the browser's Do Not Track setting.
 ],
 ```
 
-See [Multi-Tenancy](../advanced/multi-tenancy.md) for detailed configuration.
+See [Multi-Tenancy](Advanced-Multi-Tenancy) for detailed configuration.
 
 ## Event Tracking
 

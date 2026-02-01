@@ -272,7 +272,7 @@ use Illuminate\Support\Facades\Validator;
 
 $rules = [
     'path' => 'required|string|max:2048',
-    'title' => 'nullable|string|max:255',
+    'title' => 'nullable|string|max:500',
 ];
 
 $validator = Validator::make([

@@ -255,9 +255,10 @@ Display active visitors in your site header:
         })
     "
     x-show="visible"
-    wire:poll.{{ $refreshInterval }}s
+    wire:poll.visible.{{ $refreshInterval }}s
 >
     {{-- Content only refreshes when tab is visible --}}
+    {{-- Note: wire:poll.visible automatically pauses polling when the element is not visible --}}
 </div>
 ```
 
